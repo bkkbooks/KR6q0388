@@ -1,0 +1,98 @@
+canonical_identifier: bkk:krp/KR6q0388/X/v1
+canonical_location: https://kanripo.org/bkk/KR6q0388/X/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 宗門寶積錄（序．凡例．目錄）
+  identifiers:
+    krp: KR6q0388
+    cbeta: X73n1458
+    cbeta_old_id: X73n1458
+    authorityid: CA0003966
+    json_key: X1458
+  source:
+    repository: cbeta
+    path: /home/chris/src/xml-p5/X/X73/X73n1458.xml
+    old_id: X73n1458
+  edition:
+    short: X
+assets:
+  parts:
+  - {seq: 0, filename: KR6q0388_000-X.yaml, hash: 'sha256:ec9197399ca08ac61a2d24d061ec6a1f329911b669056620e5753d2c4e0cdc11'}
+  - {seq: 1, filename: KR6q0388_001-X.yaml, hash: 'sha256:55bc618cd918ebd53fd0706e4ed0c6608f6e749de4b068ea984cc0ba2915ad5a'}
+  markers:
+  - {seq: 0, role: markers, filename: assets/KR6q0388_000-X.markers.yaml, hash: 'sha256:31f75623bc16f6b8b871ba4a47440cd7ff42b403c13bb8cd6229d9a987876c5b'}
+  - {seq: 1, role: markers, filename: assets/KR6q0388_001-X.markers.yaml, hash: 'sha256:439fa53d43724cc06d09a80451edc6b6835b547cb01055c56eeaed6c1153a8bf'}
+table_of_contents:
+- ref:
+    seq: 1
+    marker_id: KR6q0388_X_001-juan-start
+    span:
+    - body
+    - 0
+    - 4493
+  label: ''
+  type: juan
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6q0388_X_001-mulu-1
+    span:
+    - body
+    - 0
+    - 0
+  label: No. 1458-A 宗門寶積錄序
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6q0388_X_001-mulu-2
+    span:
+    - body
+    - 589
+    - 589
+  label: No. 1458-B 宗門寶積錄序
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6q0388_X_001-mulu-3
+    span:
+    - body
+    - 1297
+    - 1297
+  label: No. 1458-C 序
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6q0388_X_001-mulu-4
+    span:
+    - body
+    - 2191
+    - 2191
+  label: No. 1458-D 序
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6q0388_X_001-mulu-5
+    span:
+    - body
+    - 2843
+    - 2843
+  label: 宗門寶積錄凡例
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6q0388_X_001-mulu-6
+    span:
+    - body
+    - 3376
+    - 3376
+  label: 宗門寶積錄目錄
+  type: mulu
+  level: 1
+hash: sha256:bc0d4ed9e8393fbcfc4366535fa2aab7d4605ff34c65572855118bdbb0bb7e4e

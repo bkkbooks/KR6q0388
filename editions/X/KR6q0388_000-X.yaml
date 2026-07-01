@@ -1,0 +1,17 @@
+canonical_identifier: bkk:krp/KR6q0388/x/v1/juan/0
+seq: 0
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 宗門寶積錄（序．凡例．目錄）
+  edition:
+    short: x
+  source:
+    repository: cbeta
+    path: /home/chris/src/xml-p5/X/X73/X73n1458.xml
+    old_id: X73n1458
+hash: sha256:ec9197399ca08ac61a2d24d061ec6a1f329911b669056620e5753d2c4e0cdc11
