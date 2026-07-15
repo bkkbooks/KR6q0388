@@ -2,7 +2,7 @@ canonical_identifier: bkk:krp/KR6q0388/v1
 canonical_location: https://kanripo.org/bkk/KR6q0388/v1
 canonical_set:
   identifier: bkk:charset/cjk-v1
-  hash: sha256:7cf5854f9b7b99617990762b56ca5289dd34e1992baf324bb7716157d9a4b2ee
+  hash: sha256:37995e65f5e6cdc8cfbc980fea50ec86663e3e7de950809f7e37f003754b3227
 metadata:
   title: 宗門寶積錄（序．凡例．目錄）
   identifiers:
@@ -22,10 +22,10 @@ editions:
 assets:
   parts:
   - {seq: 0, filename: KR6q0388_000.yaml, hash: 'sha256:ec9197399ca08ac61a2d24d061ec6a1f329911b669056620e5753d2c4e0cdc11'}
-  - {seq: 1, filename: KR6q0388_001.yaml, hash: 'sha256:55bc618cd918ebd53fd0706e4ed0c6608f6e749de4b068ea984cc0ba2915ad5a'}
+  - {seq: 1, filename: KR6q0388_001.yaml, hash: 'sha256:2c519188aa86512133f4bbd46cb5d086cc4bf7059d1d2fd7a407145ac3cca9e7'}
   markers:
   - {seq: 0, role: markers, filename: assets/KR6q0388_000.markers.yaml, hash: 'sha256:0043b427e883085d603db6a33a3c77f6c0e64e5ae100cda8cdd9b1a3adcb09d8'}
-  - {seq: 1, role: markers, filename: assets/KR6q0388_001.markers.yaml, hash: 'sha256:eab6ea26b61db4a7509ed3875b286d6b1c66a698bee372d3ece3ab2215108fcd'}
+  - {seq: 1, role: markers, filename: assets/KR6q0388_001.markers.yaml, hash: 'sha256:81eb55e8d11f73e10919742bc44f1972db00a011c842be1c18cb4f97783e63e3'}
 table_of_contents:
 - ref:
     seq: 1
@@ -97,4 +97,7 @@ table_of_contents:
   label: 宗門寶積錄目錄
   type: mulu
   level: 1
-hash: sha256:7df1412d17a39555c7ed314927ac9f985b82f3e362ae7fb7905f7d0cd946ac69
+hash: sha256:dbb2cbc45526e756629d10cc2954ed1698b0d04a587aa9bbd72664e86131d756
+mappings:
+- canonical_identifier: bkk:mapping/variant-fold-v1
+  hash: sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20
